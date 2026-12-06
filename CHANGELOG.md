@@ -18,6 +18,12 @@ Format inspiré de « Keep a Changelog ». Versions sémantiques : `majeure.mine
 - Panneau de l'inscription : « avant le 12 novembre », date passée, devient « cette semaine ».
   Aperçu de l'accueil : `saasclair.com/app` au lieu de `app.saasclair.fr`.
 
+### Sécurité
+- **Next.js 16.4.3 → 16.4.6** (correctif) : failles publiées fin novembre (fuite et
+  empoisonnement de cache, en-tête de réponse injecté sur un serveur auto-hébergé, contournement
+  du refus des images SVG). Outils de développement vulnérables mis à jour (`cross-spawn`,
+  `minimatch`) : `npm audit` à 0 vulnérabilité.
+
 ### Corrigé (Stripe)
 - **Un projet peut lire le compte Stripe de SaasClair lui-même** (l'éditeur qui mesure son
   propre SaaS) : Stripe refuse l'en-tête `Stripe-Account` sur son propre compte, il est donc
