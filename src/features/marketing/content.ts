@@ -1,6 +1,7 @@
 // Textes du site vitrine (ton : clair, direct, rassurant — aucun jargon).
 
-import { MONTHLY_PRICE } from "@/features/billing/plans";
+import { MONTHLY_PRICE, VISIT_LIMIT } from "@/features/billing/plans";
+import { formatNumber } from "@/lib/format";
 
 export const NAV_LINKS = [
   { href: "/#fonctionnalites", label: "Fonctionnalités" },
@@ -75,46 +76,44 @@ export const RETENTION_POINTS = [
   },
 ] as const;
 
+/** Seule différence entre les offres : le nombre de visites suivies chaque mois. */
+const visits = (limit: number | null) =>
+  limit === null ? "Visites sans limite" : `Jusqu'à ${formatNumber(limit)} visites par mois`;
+
+/**
+ * Inclus dans chaque offre. N'écrire ici que ce qui existe vraiment dans l'application : la
+ * page de tarifs, la page de paiement, la fiche lue par Google et llms.txt reprennent cette liste.
+ */
+const INCLUDED = [
+  "1 SaaS suivi",
+  "Connexion Stripe en un clic : nous lisons, sans jamais rien modifier",
+  "Canaux, tunnel et clients à risque calculés tout seuls",
+  "Alertes par email et Slack",
+  "Résumé de la semaine chaque lundi par email",
+] as const;
+
 export const PLANS = [
   {
     id: "starter",
     name: "Starter",
-    pitch: "Pour comprendre son SaaS, seul.",
+    pitch: "Pour un SaaS qui démarre.",
     monthly: MONTHLY_PRICE.starter,
-    features: [
-      "1 SaaS suivi",
-      "Jusqu'à 50 000 visites par mois",
-      "Connexion Stripe en un clic : nous lisons, sans jamais rien modifier",
-      "3 recommandations chaque lundi",
-      "Rapport hebdomadaire par email",
-    ],
+    features: [visits(VISIT_LIMIT.starter), ...INCLUDED],
   },
   {
     id: "growth",
     name: "Growth",
-    pitch: "Pour une équipe qui veut agir vite.",
+    pitch: "Pour un SaaS qui grandit.",
     monthly: MONTHLY_PRICE.growth,
     isRecommended: true,
-    features: [
-      "3 SaaS suivis",
-      "Jusqu'à 200 000 visites par mois",
-      "Alertes immédiates par email et Slack",
-      "Tunnels personnalisés",
-      "Jusqu'à 5 membres d'équipe",
-    ],
+    features: [visits(VISIT_LIMIT.growth), ...INCLUDED],
   },
   {
     id: "pro",
     name: "Pro",
-    pitch: "Pour les agences et les gros volumes.",
+    pitch: "Pour un SaaS à fort trafic.",
     monthly: MONTHLY_PRICE.pro,
-    features: [
-      "SaaS suivis illimités",
-      "Rapports pour vos clients",
-      "Marque blanche",
-      "Accès API",
-      "Accompagnement dédié",
-    ],
+    features: [visits(VISIT_LIMIT.pro), ...INCLUDED],
   },
 ] as const;
 

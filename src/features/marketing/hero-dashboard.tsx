@@ -214,7 +214,7 @@ export function HeroDashboard() {
             <span className="size-2.5 rounded-full bg-line" />
             <span className="size-2.5 rounded-full bg-line" />
             <span className="mx-auto flex items-center gap-1.5 rounded-full border border-line bg-white px-3 py-1 text-[11px] text-slate">
-              <Lock className="size-3" /> app.saasclair.fr
+              <Lock className="size-3" /> saasclair.com/app
             </span>
           </div>
 

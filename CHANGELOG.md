@@ -4,6 +4,20 @@ Format inspiré de « Keep a Changelog ». Versions sémantiques : `majeure.mine
 
 ## [Non publié]
 
+### Corrigé (tarifs : ne promettre que ce qui existe)
+- **Offres** : toutes les fonctions sont incluses dans Starter, Growth et Pro ; seul le nombre
+  de visites suivies change (50 000, 200 000, sans limite). Retirés, car absents de
+  l'application : plusieurs SaaS suivis, tunnels personnalisés, membres d'équipe, rapports pour
+  vos clients, marque blanche, accès API, accompagnement dédié. « Alertes immédiates » devient
+  « Alertes par email et Slack » (vérifiées chaque heure). Même liste sur la page de paiement,
+  la fiche lue par Google et `llms.txt`. Un test vérifie que les offres ne diffèrent que par
+  les visites.
+- **« Le plus choisi »** devient « Recommandé » (rien ne le prouvait).
+- **Paramètres › Équipe** : plus de faux formulaire d'invitation (aucun email ne partait) ;
+  l'écran dit que le compte est personnel et que l'invitation de collègues arrive bientôt.
+- Panneau de l'inscription : « avant le 12 novembre », date passée, devient « cette semaine ».
+  Aperçu de l'accueil : `saasclair.com/app` au lieu de `app.saasclair.fr`.
+
 ### Corrigé (Stripe)
 - **Un projet peut lire le compte Stripe de SaasClair lui-même** (l'éditeur qui mesure son
   propre SaaS) : Stripe refuse l'en-tête `Stripe-Account` sur son propre compte, il est donc
