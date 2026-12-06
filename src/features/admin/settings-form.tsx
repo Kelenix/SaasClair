@@ -174,7 +174,7 @@ export function SettingsForm({ initial }: { initial: Record<keyof SiteSettingsIn
         {field({
           name: "contactEmail",
           label: "Email de contact",
-          placeholder: "bonjour@saasclair.fr",
+          placeholder: "bonjour@saasclair.com",
           help: "Affiché dans le pied de page du site.",
         })}
       </Card>

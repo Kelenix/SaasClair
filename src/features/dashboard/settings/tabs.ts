@@ -1,7 +1,7 @@
 // Onglets des paramètres, partagés par la page (serveur) et les onglets (navigateur).
 export const SETTINGS_TABS = [
   { id: "projet", label: "Projet" },
-  { id: "equipe", label: "Équipe et rôles" },
+  { id: "equipe", label: "Équipe" },
   { id: "abonnement", label: "Abonnement" },
   { id: "confidentialite", label: "Confidentialité" },
   { id: "integrations", label: "Intégrations" },

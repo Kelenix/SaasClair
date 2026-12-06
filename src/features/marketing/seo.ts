@@ -157,7 +157,7 @@ export function llmsText({ faq, about }: { faq: FaqEntry[]; about: string | null
     "",
     "## Tarifs",
     "",
-    `Essai gratuit de ${TRIAL_DAYS} jours sur chaque offre, sans carte bancaire. Prix hors taxes, par mois ; ${ANNUAL_DISCOUNT * 100} % de remise en payant à l'année.`,
+    `Toutes les fonctions sont incluses dans chaque offre : seul le nombre de visites suivies chaque mois change. Essai gratuit de ${TRIAL_DAYS} jours sur chaque offre, sans carte bancaire. Prix hors taxes, par mois ; ${ANNUAL_DISCOUNT * 100} % de remise en payant à l'année.`,
     "",
     ...PLANS.map(
       (plan) =>

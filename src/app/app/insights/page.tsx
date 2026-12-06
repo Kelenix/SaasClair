@@ -173,7 +173,7 @@ async function Insights() {
         title="Insights et alertes"
         summary={`Les recommandations que vous avez appliquées rapportent ${formatEuro(stats.measured)} de plus chaque mois.`}
         period={period}
-        liveLabel="Nouveaux insights chaque lundi"
+        liveLabel="Recalculés à chaque visite"
       />
       <KpiCards
         kpis={[

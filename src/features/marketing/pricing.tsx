@@ -35,8 +35,8 @@ export function Pricing() {
             Un prix simple. {TRIAL_DAYS} jours pour essayer.
           </h2>
           <p className="text-[17px] text-slate">
-            Le même essai gratuit sur chaque offre, sans carte bancaire. Prix hors taxes : la TVA
-            est calculée selon votre pays au paiement.
+            Toutes les fonctions sur chaque offre : seul le nombre de visites change. Essai gratuit
+            sans carte bancaire. Prix hors taxes : la TVA est calculée selon votre pays au paiement.
           </p>
         </Reveal>
 
@@ -93,7 +93,7 @@ export function Pricing() {
                       tone="attention"
                       className="absolute -top-3 left-7 bg-gold text-forest-deep"
                     >
-                      Le plus choisi
+                      Recommandé
                     </Badge>
                   )}
                   <h3 className={cn("text-2xl", isRecommended && "text-cream")}>{plan.name}</h3>

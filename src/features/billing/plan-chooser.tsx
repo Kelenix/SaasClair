@@ -74,7 +74,7 @@ export function PlanChooser({ preferred = null }: { preferred?: string | null })
               <div className="mb-1 flex items-center justify-between gap-2">
                 <p className="font-serif text-xl font-semibold text-forest">{plan.name}</p>
                 {isRecommended && (
-                  <Badge tone="attention">{isPreferred ? "Votre choix" : "Le plus choisi"}</Badge>
+                  <Badge tone="attention">{isPreferred ? "Votre choix" : "Recommandé"}</Badge>
                 )}
               </div>
               <p className="mb-4 text-sm text-slate">{plan.pitch}</p>

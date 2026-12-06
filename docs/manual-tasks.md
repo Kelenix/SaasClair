@@ -1,16 +1,16 @@
 # Ce que vous devez faire vous-même
 
-> Mis à jour le 14 novembre 2026. Tout ce qui n'est pas dans la partie « À faire » est soit
+> Mis à jour le 6 décembre 2026. Tout ce qui n'est pas dans la partie « À faire » est soit
 > déjà fait, soit automatique. Une seule liste fait foi : celle-ci.
 
 ## En résumé
 
 | | Combien | Temps |
 |---|---|---|
-| **À faire** avant d'ouvrir au public | 2 tâches | environ 7 min |
-| **Facultatif**, quand vous voulez | 7 tâches | — |
+| **À faire** avant d'ouvrir au public (et avant toute publicité) | 4 tâches | environ 17 min |
+| **Facultatif**, quand vous voulez | 6 tâches | — |
 | **Décisions** à me donner | aucune | — |
-| **Déjà fait** | 26 tâches et décisions | rien à faire |
+| **Déjà fait** | 27 tâches et décisions | rien à faire |
 
 ---
 
@@ -37,6 +37,31 @@ pas encore enregistré (« Kelenix Tech » toujours relié) :
 En une minute, votre abonnement Starter apparaît dans Revenus et Churn. L'ancien compte
 « Kelenix Tech » est détaché tout seul, et ses données sont effacées de SaasClair.
 
+### ⬜ 3. M'envoyer vos informations légales (5 min)
+
+La loi les demande pour vendre en ligne, et Google comme Meta vérifient l'identité des
+annonceurs. Aujourd'hui, les mentions légales n'ont ni adresse ni numéro d'entreprise, et il n'y
+a pas de conditions générales de vente. Envoyez-moi dans la conversation :
+
+- la forme de l'entreprise (micro-entreprise, SAS, SASU…) et son nom exact ;
+- l'adresse du siège ;
+- le numéro SIREN (ou RCS) ;
+- le prénom et le nom du directeur de la publication.
+
+Je complète les mentions légales et je rédige les conditions générales de vente.
+
+### ⬜ 4. Faire une vraie inscription d'essai (5 min)
+
+C'est le dernier test avant la publicité, que je ne peux pas faire sans créer de compte sur le
+site en ligne. Avec une autre adresse email que la vôtre (une adresse Gmail secondaire suffit) :
+
+1. Sur `saasclair.com`, cliquez sur « Essai gratuit » et créez le compte.
+2. Vérifiez que l'email de confirmation arrive (regardez aussi les indésirables), puis cliquez
+   dessus : la configuration doit s'ouvrir.
+3. Supprimez ensuite ce compte : **Paramètres › Confidentialité › Supprimer mon compte**.
+
+Si l'email n'arrive pas en 5 minutes, dites-le-moi.
+
 ---
 
 ## 2. Facultatif, quand vous voulez
@@ -44,12 +69,11 @@ En une minute, votre abonnement Starter apparaît dans Revenus et Churn. L'ancie
 | Tâche | Où | Remarque |
 |---|---|---|
 | Ajouter de **vrais témoignages**, avec l'accord des personnes | Administration › Témoignages | La section reste cachée tant qu'il n'y en a pas. Jamais de faux avis (interdit). |
-| Brancher la **publicité** (Google Ads, GA4, Meta, LinkedIn) | Administration › Paramètres | Ensuite, dites-le-moi : j'ajoute ces outils à la politique de confidentialité. |
+| Brancher la **publicité** (Google Ads, GA4, Meta, LinkedIn) | Administration › Paramètres | À faire **avant de payer une campagne**, pour la régie que vous utilisez : sans cela, elle ne sait pas quelles pubs amènent des inscrits. Ensuite, dites-le-moi : j'ajoute ces outils à la politique de confidentialité. |
 | Ne pas compter **vos propres visites** dans vos chiffres | Sur chaque navigateur que vous utilisez (ordinateur, téléphone) : ouvrez `saasclair.com/confidentialite`, puis cliquez sur « Ne plus compter mes visites » | 1 clic par navigateur. Sinon, vos passages quotidiens sur le site et le tableau de bord gonflent vos visites. |
 | Publier les **premières pubs vidéo** (36 s, avec voix off) | Sur votre ordinateur, dossier `marketing/` : verticale `pub-ugc-verticale/renders/saasclair-pub-verticale-v2-voix.mp4` pour TikTok, Instagram (Reels) et YouTube Shorts ; horizontale `pub-ugc-horizontale/renders/saasclair-pub-horizontale-voix.mp4` pour YouTube, LinkedIn, Facebook et votre site | Faites le 14 novembre avec les vrais écrans de SaasClair et une voix off française de synthèse, sans sous-titres. Une musique douce peut être ajoutée sous la voix au moment de publier. Elles renvoient vers « Essai gratuit 7 jours » sur saasclair.com. |
 | Faire **parler de SaasClair ailleurs** | Fiches gratuites sur Product Hunt, G2 et Capterra ; quelques messages sur LinkedIn ou Reddit | C'est ce qui pèse le plus pour être cité par ChatGPT ou Gemini : les IA recommandent les outils dont on parle sur d'autres sites. Les effets prennent quelques semaines. |
 | M'envoyer les **logos en SVG** s'ils existent | Dans la conversation | Ils seraient plus nets sur les grands écrans. |
-| Compléter les **mentions légales** : adresse du siège et numéro SIREN | Dans la conversation | Laissés vides à votre demande. La loi les demande pour une activité commerciale : envoyez-les-moi dès que vous les avez, je les ajoute. |
 
 ---
 
@@ -90,6 +114,7 @@ Aucune décision en attente : les 4 questions ont reçu votre réponse le 14 nov
 | Décision : intégrations (Google Analytics, Search Console, HubSpot, Pipedrive) | ✅ Affichées « Bientôt » dans Paramètres › Intégrations, sans faux bouton ; à construire si vos clients les demandent |
 | Surveillance du site (UptimeRobot) | ✅ Toutes les 5 minutes sur `saasclair.com/api/health?complet=1` (site, connexion et base), alerte par email ; réglée le 14 novembre |
 | Docker Desktop pour le développement local | ✅ Utile seulement si vous développez sur votre poste |
+| Tarifs alignés sur l'application | ✅ Corrigé le 6 décembre : les 3 offres comprennent toutes les fonctions, seul le nombre de visites change. Retirées car absentes : plusieurs SaaS, équipe, tunnels personnalisés, rapports clients, marque blanche, API, accompagnement dédié. « Le plus choisi » devient « Recommandé ». L'écran Équipe ne fait plus croire qu'une invitation part |
 
 ---
 

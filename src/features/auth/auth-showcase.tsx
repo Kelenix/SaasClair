@@ -94,7 +94,7 @@ export function AuthShowcase() {
           <span className="mb-1 flex items-center gap-1.5 text-[11px] font-bold tracking-[0.1em] text-gold-ink uppercase">
             <Icon icon={Sparkles} anim="pop" className="size-3.5" /> Insight de la semaine
           </span>
-          Relancez Lumen Bureau avant le 12 novembre :{" "}
+          Relancez Lumen Bureau cette semaine :{" "}
           <strong className="text-forest">420 € par mois</strong> en jeu.
         </m.div>
       </div>
